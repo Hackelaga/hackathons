@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "organization": "hackelaga",
+  "domains": [
+    "hackelaga.org",
+    "hackelaga.com",
+    "hackelaga.ai"
+  ],
+  "motions": [
+    {
+      "id": "0x01",
+      "slug": "0x01-name-the-collective",
+      "title": "Name the Montreal AI Collective",
+      "date": "2026-12-21",
+      "quorum": "5/5",
+      "status": "ratified",
+      "winner": "hackelaga",
+      "doc": "motions/0x01-name-the-collective/RESULT.md"
+    },
+    {
+      "id": "0x02",
+      "slug": "0x02-new-year-2027-hackathon",
+      "title": "New Year 2027 Hackathon Idea (Moat + 3 Axes)",
+      "date": "2026-12-23",
+      "quorum": "0/5",
+      "status": "draft",
+      "winner": null,
+      "doc": "motions/0x02-new-year-2027-hackathon/BRIEF.md"
+    }
+  ],
+  "editions": [
+    {
+      "id": "2027-01-new-year-hack",
+      "edition": "2027-01",
+      "title": "New Year 2027 Hack (Jan or Feb 2027)",
+      "status": "brainstorming",
+      "motion_id": "0x02",
+      "repo": null,
+      "doc": "editions/2027-01-new-year-hack/README.md"
+    }
+  ]
+}
