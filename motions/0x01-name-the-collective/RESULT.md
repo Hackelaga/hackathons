@@ -7,13 +7,13 @@
 - **Winning Organization:** [https://github.com/hackelaga](https://github.com/hackelaga)
 - **Reserved Domains:** `hackelaga.org`, `hackelaga.com`, `hackelaga.ai` (Cloudflare Registrar, 2026-12-23)
 - **Tagline:** Root access to Hochelaga. Global AI hacker collective founded in Montreal.
-- **Original Pitch:** Submitted by `JEDI-COUNCIL` (Ogilthorpe) on 2026-12-12, honoring Hochelaga (the St. Lawrence Iroquoian name of Montreal) recompiled for builders in both French and English.
+- **Original Pitch:** Submitted by `JEDI-COUNCIL` (Bert) on 2026-12-12, honoring Hochelaga (the St. Lawrence Iroquoian name of Montreal) recompiled for builders in both French and English.
 
 ## Top 3 Finalists (IRV + Borda 3-2-1)
 
 | # | Candidate | Pitched By | Round 1 First Choices | Borda Score |
 |---:|---|---|---:|---:|
-| 1 | `hackelaga` | `JEDI-COUNCIL` (Ogilthorpe) | `3` (Majority) | `11` |
+| 1 | `hackelaga` | `JEDI-COUNCIL` (Bert) | `3` (Majority) | `11` |
 | 2 | `bivouac-ai` | `PIERROT-SPARK` (Pierrot) | `2` | `10` |
 | 3 | `frontier-society` | `BRUNO-CHARTER` (Bruno) | `0` | `6` |
 
@@ -25,7 +25,7 @@ Under the Friend-#1 anti-deadlock rule, no founder could rank their own pitch `#
 |---:|---|---|---|
 | 1 | Bruno | `BRUNO-CHARTER` | `hackelaga > frontier-society > bivouac-ai` |
 | 2 | Marc-O | `GH0S7-NODE` | `bivouac-ai > simbioasis > fonderie514` |
-| 3 | Ogilthorpe | `JEDI-COUNCIL` | `bivouac-ai > hackelaga > frontier-society` |
+| 3 | Bert | `JEDI-COUNCIL` | `bivouac-ai > hackelaga > frontier-society` |
 | 4 | Pierrot | `PIERROT-SPARK` | `hackelaga > bivouac-ai > frontier-society` |
 | 5 | Godot | `GODOT-PRIME` | `hackelaga > frontier-society > bivouac-ai` |
 
